@@ -1,9 +1,10 @@
 Hey there ,Im Roshan 
 Pursuing CSE IoT in ITER SOA
+<!--
 I have Interest in Robotics and Software Development
 Currently learning App development 
 
-
+-->
 
 
 <!--
