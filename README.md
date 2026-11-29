@@ -1,4 +1,4 @@
-Hey there ,Im Roshan 
+Hey there ,Im Roshan Mishra
 Pursuing CSE IoT in ITER SOA
 <!--
 I have Interest in Robotics and Software Development
